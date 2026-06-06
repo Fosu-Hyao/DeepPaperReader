@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "DeepPaperReader default desktop permissions",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

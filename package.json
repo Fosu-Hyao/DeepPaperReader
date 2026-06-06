@@ -1,0 +1,13 @@
+{
+  "name": "deeppaperreader",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "api:dev": "cd apps/api && uv run uvicorn app.main:app --host 127.0.0.1 --port 8765",
+    "api:test": "cd apps/api && uv run pytest -q",
+    "desktop:dev": "npm --prefix apps/desktop run dev",
+    "desktop:build": "npm --prefix apps/desktop run build",
+    "tauri:dev": "npm --prefix apps/desktop run tauri -- dev",
+    "tauri:build": "npm --prefix apps/desktop run tauri -- build"
+  }
+}
